@@ -1,0 +1,11 @@
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and local files
+.env
+*.log
+node_modules/
+vendor/
